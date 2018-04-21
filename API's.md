@@ -36,6 +36,20 @@ Error's indicated by `"success": false`, followed by `"message": "..."`.
 }
 ```
 
+### Constants 
+#### Status
+Indicated by `"..._status": 1 or 2` wherein `1 = false` and `2 = true`.
+
+**Example:**
+```
+user_status = 1 //  that is user_status = inactive
+user_status = 2 //  that is user_status = active
+place_status = 1 // that is place_status = unverified
+place_status = 2 // that is place_status = verified
+```
+#### token (for development)
+> Token for development purpose is available in Slack channel #cp_eplore_india, or contact Mod's/Co. Mod's.
+
 ## API's
 
 ### State (All states in India)
