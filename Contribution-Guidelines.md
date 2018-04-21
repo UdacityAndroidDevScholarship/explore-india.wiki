@@ -8,6 +8,25 @@
 * All the PR’s need to be sent to the master branch 
 * Please utilize `PR template` & `Issue template` while submitting issue/PRs. It reduces the time of communication & mods can reach to one conclusion easily. 
 
+## Issue Tracker Guidelines
+Search for similar entries before submitting your own, there's a good chance somebody else had the same issue or feature request. Show your support with :+1: and/or join the discussion. Please submit issues in the following format and feature requests in a similar format:
+
+* Summary: Summarize your issue in one sentence (what goes wrong, what did you expect to happen)
+* Steps to reproduce: How can we reproduce the issue?
+* Expected behavior: What did you expect the app to do?
+* Observed behavior: What did you see instead? Describe your issue in detail here.
+* Device and Android version: What make and model device (e.g., Samsung Galaxy S3) did you encounter this on? What Android version (e.g., Android 4.0 Ice Cream Sandwich) are you running? 
+* Screenshots: Can be created by pressing the Volume Down and Power Button at the same time on Android 4.0 and higher.
+* Possible fixes: If you can, link to the line of code that might be responsible for the problem.
+
+
+## Pull request Guidelines
+
+* Follow the Pull request template.
+* Commit messages should follow this template: `Fix #<issue-no> - <issue-description>`
+* Squash all your commits to a single commit.
+* Create new branch before adding and commiting your changes ( This allows you to send multiple Pull Requests )
+
 ## Avoid doing the following mistakes
 1. Fix a new issue and submit a PR without reporting and getting it approved at first.
 2. Fix an issue assigned to somebody else and submit a PR before the assignee does. 
