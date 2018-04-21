@@ -75,14 +75,10 @@ place_status = 2 // that is place_status = verified
         {
             "state_id": "1",
             "state_name": "Andhra Pradesh",
-            "state_status": "2",
-            "state_code": "AP"
-        },
-        {
-            "state_id": "2",
-            "state_name": "Arunachal Pradesh",
-            "state_status": "2",
-            "state_code": "AR"
+            "state_code": "AP",
+            "description": "Located at Belum Village in Kurnool district, Belum Caves, the second largest cave in the Indian subcontinent and the longest in the plains of India, was formed by the constant flow of underground water. This natural underground cave has long passages, spacious chambers, fresh water galleries and siphons.",
+            "img": "https://ei.wevands.com/uploads/state_img_ap.jpg",
+            "state_status": "2"
         },
         {
             ...
