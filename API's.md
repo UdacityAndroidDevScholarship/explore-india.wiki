@@ -64,7 +64,7 @@ place_status = 2 // that is place_status = verified
  #### PARAMS
    | **param** | **value type** |
    |-----------|----------------|
-   | `token`   | unique token   |
+   | `token`   | unique token id|
 
  #### Response Example:
  ```
@@ -98,8 +98,8 @@ place_status = 2 // that is place_status = verified
  #### PARAMS
    | **param**    | **value type** |
    |--------------|----------------|
-   | `token`      | unique token   |
-   | `state_code` | State Code     |
+   | `token`      | unique token id|
+   | `state_code` | 2 Char         |
 
  #### Response Example:
  ```
@@ -120,6 +120,53 @@ place_status = 2 // that is place_status = verified
             "city_status": "1",
             "user_id": "43",
             "add_date": "2018-04-05 14:44:16"
+        },
+        {
+            ...
+        },
+        ...
+    ]
+ }
+```
+
+### Places (All `places` in particular `city`)
+ Url: https://ei.wevands.com/api/v1.0.0/places.php (Right click and click on "Copy link ..")
+ 
+ #### PARAMS
+   | **param**    | **value type** |
+   |--------------|----------------|
+   | `token`      | unique token id|
+   | `city_id`    | Integer        |
+
+ #### Response Example:
+ ```
+ {
+    "success": true,
+    "message": "Success",
+    "response": [
+        {
+            "place_id": "1",
+            "place_name": "Gateway Of India",
+            "place_local_name": "Gateway Of India",
+            "place_description": "Grand, Indo-Saracenic-style, 26m-tall triumphal stone arch, built on the waterfront in 1924.",
+            "city_id": "1",
+            "place_google_place_id": "ChIJve6TOcfR5zsROpFK1_uLjJ4",
+            "place_type": "1",
+            "place_add_by": "User demo",
+            "place_add_date": "2018-03-04 14:50:47",
+            "place_status": "1"
+        },
+        {
+            "place_id": "7",
+            "place_name": "Hanging Gardens of Mumbai",
+            "place_local_name": "Hanging Garden",
+            "place_description": "Terraced gardens perched at the top of Malabar Hills",
+            "city_id": "1",
+            "place_google_place_id": "ChIJn3Q-5QnO5zsRmouUzzMGp5Q",
+            "place_type": "1",
+            "place_add_by": "29",
+            "place_add_date": "2018-04-04 23:06:34",
+            "place_status": "1"
         },
         {
             ...
