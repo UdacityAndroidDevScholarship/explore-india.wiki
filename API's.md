@@ -7,13 +7,14 @@
 ## API's Response pattern
 
 ### Success
-Success indicated by `"success": true`, followed by `"message": [{..},{..}]`.
+Success indicated by `"success": true`, followed by `"message": "..."`, `"response": [{..},{..}]`.
 
 **Example:**
 ```
 {
     "success": true,
-    "message": [
+    "message": "...",
+    "response": [
         {
             ...
         },
@@ -49,7 +50,8 @@ Error's indicated by `"success": false`, followed by `"message": "..."`.
  ```
  {
     "success": true,
-    "message": [
+    "message": "Success",
+    "response": [
         {
             "state_id": "1",
             "state_name": "Andhra Pradesh",
