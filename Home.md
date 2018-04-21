@@ -5,5 +5,3 @@ This application is a collaborative project made by the Google Udacity Android D
 
 In case of any query/advice, reach out to the project moderators on Slack channel #cp-explore-india
 
-## Application temporary UI prototypes
-https://drive.google.com/drive/folders/1UbtI0Wrbqv2Ql5BaL4I4JGXS_WalP2I6?usp=sharing
