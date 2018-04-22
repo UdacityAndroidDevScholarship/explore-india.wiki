@@ -18,5 +18,90 @@
   * **Adapters Item-** ​`item_contacts.xml`<br/>
   * **Toollbar -** ​`toolbar_custom.xml`<br/>
 
+## Java codes
+## Variable Declaration
+* **Member variables Naming:** variables name start with `m`
+  * **String name-** ​`String mStrName;`<br/>
+  * **TexView textViewName-** ​`TexView mTvName;`<br/>
+* **FINAL variables Naming:** variables name in UPPER_CASE  `public ​​static ​​final​​ int ​​SOME​_CONSTANT​=​​42​;`<br/>
+* **Android constants/keys naming with prefix:**<br/> 
+  * **SharedPreferences -** `PREF_`
+  * **Bundle-** `BUNDLE_`
+  * **Intent Extra-** `EXTRA_`
+
+## Logical codes 
+* **Don't ignore exceptions**<br/>
+  `void​ setServerPort(String value) {`<br/>
+  `try​​{`<br/>
+  `serverPort =​​Integer.​parseInt(value);​`<br/>
+  `} catch​​(NumberFormatException e)`<br/>
+  `{ // Appropriate Message to user or error handling` 
+  `}`<br/>
+  `}`
+
+* **Don't catch generic exception**<br/>
+ ` try​{`<br/>
+  `someComplicatedIOFunction();   ​    // may throw IOException`<br/>
+  `someComplicatedParsingFunction();  ​// may throw ParsingException`<br/>
+  `someComplicatedSecurityFunction(); //​ may throw SecurityException` <br/>
+  `//​ phew, made it all the way`<br/>
+  `} catch​​(Exception e) {	     //​ I'll just catch all exceptions`<br/>
+  `handleError();	            //​ with one generic handler!` <br/>
+  `}`
+
+* **Braces standard braces alignment**<br/>
+`public void method() {`<br/>
+    `if (condition()) {`<br/>
+      `try {`<br/>
+        `something();`<br/>
+      `} catch (ProblemException e) {`<br/>
+        `recover();`<br/>
+      `}`<br/>
+    `} else if (otherCondition()) {`<br/>
+      `somethingElse();`<br/>
+    `} else {`<br/>
+      `lastThing();`<br/>
+    `}`<br/>
+  `}`<br/>
+* **Mention access specifier -**  `private​​ int ​​mTotal​=​​0​;`<br/>
+* **Activity life-cycle order e.g -**
+
+`public ​class ​​MainActivity ​​extends​​ Activity​​{`<br/>
+                 `//Order matches Activity lifecycle`<br/>
+`@Override​`<br/>
+`public​​void​​onCreate​()​ {}`<br/>
+
+`@Override​`<br/>
+`public​​void​​onResume​()​ {}`<br/>
+
+`@Override​`<br/>
+`public​​void​​onPause​()​ {}`<br/>
+
+`@Override​`<br/>
+`public​​void​​onDestroy​()​ {}`<br/>
+`}`<br/>
+* **App Global Constants -** Use `AppConstants.java`  for constant/final values<br/>
+`public class AppConstants {`<br/>
+       `/*API SERVER URL*/`<br/>
+    `public static String BASE_URL="http://server.com/api/v1/";`<br/>
+    `public static String SIGNUP_URL=BASE_URL+"register";`<br/>
+
+    `public static String CONTENT_TYPE="application/json; charset=utf-8";`<br/>
+      `/*JSON Parsing keys*/`<br/>
+    `public static String KEY_PHONE="phone";`<br/>
+    `public static String KEY_NAME="name";`<br/>
+`}`
+* Avoid writing each line of code within `onCreate()` or any function
+
+## XML codes
+* **Use self closing tags -**<br/>
+`<TextView​`<br/>
+`android:id="@+id/text​_view_profile"`<br/>
+`android:layout_width="wrap​_content"`<br/>
+`android:layout_height="wrap​_content"​/>`<br/>
+* **ID naming -**<br/>
+  * `ImageView imgProfile`, `TextView tvName`
+## Espresso tests
+* Every Espresso test class usually targets an Activity, therefore the name should match the name of the targeted Activity followed by ​Test,​ e.g. ​`SignInActivityTest`<br/>
 
 
