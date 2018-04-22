@@ -108,7 +108,11 @@
   * Use InBuild resultCode `Activity.RESULT_OK` and `Activity.RESULT_CANCELLED`<br/>
   * And in `onRequestPermissionsResult()`<br/>
    `private int final REQUEST_STORAGE_PERMISSION=1;`<br/>
-
+* Use Java and Android API’s e.g<br/>
+ `ArrayList<String> nameList;`<br/>
+ `Collections.sort(nameList);`<br/>
+ `Collections.binarySearch(nameList,"David");`<br/>
+ `Collections.fill(nameList,"N/A");`<br/>
 
 ## XML codes
 * **Use self closing tags -**<br/>
