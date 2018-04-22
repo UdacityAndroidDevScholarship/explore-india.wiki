@@ -80,8 +80,9 @@
 `@Override​`<br/>
 `public​​void​​onDestroy​()​ {}`<br/>
 `}`<br/>
-* **App Global Constants -** Use `AppConstants.java`  for constant/final values<br/>
-`public class AppConstants {`<br/>
+* **App Global Constants -** 
+  * Use `AppConstants.java`  for constant/final values<br/>
+    `public class AppConstants {`<br/>
        `/*API SERVER URL*/`<br/>
     `public static String BASE_URL="http://server.com/api/v1/";`<br/>
     `public static String SIGNUP_URL=BASE_URL+"register";`<br/>
@@ -91,7 +92,23 @@
     `public static String KEY_PHONE="phone";`<br/>
     `public static String KEY_NAME="name";`<br/>
 `}`
-* Avoid writing each line of code within `onCreate()` or any function
+   * Avoid writing each line of code within `onCreate()` or any function divide it in functions<br/>
+   `@Override`<br/>
+    `protected void onCreate(Bundle savedInstanceState) {`<br/>
+        `super.onCreate(savedInstanceState);`<br/>
+        `setContentView(R.layout.activity_profile);`<br/>
+        `findAllViews();`<br/>
+        `initialize();`<br/>
+        `getProfileData(userId);`<br/>
+    `}`<br/>
+  * Make app functionality in modules
+  * Create and use `requestCode` and `resultCode` for `onActivityResult()` e.g<br/>
+`// requestCode`<br/>
+`private int final REQUEST_CAMERA=1;`<br/>
+  * Use InBuild resultCode `Activity.RESULT_OK` and `Activity.RESULT_CANCELLED`<br/>
+  * And in `onRequestPermissionsResult()`<br/>
+   `private int final REQUEST_STORAGE_PERMISSION=1;`<br/>
+
 
 ## XML codes
 * **Use self closing tags -**<br/>
