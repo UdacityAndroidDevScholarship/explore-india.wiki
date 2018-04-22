@@ -1,4 +1,4 @@
-# Project structure
+## Project structure
 ## File naming
 * **Class Naming:** Class names are written in ​UpperCamelCase like ​`SignInActivity`,​`SignInFragment`<br/>
 * **Class Type:** mention type of class in name like:<br/>
