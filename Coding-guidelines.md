@@ -142,12 +142,15 @@
   * Make app functionality in modules
 
   * Create and use `requestCode` and `resultCode` for `onActivityResult()` e.g
+
     > private int final REQUEST_CAMERA=1;
 
   * Use InBuild resultCode
+
     > Activity.RESULT_OK
 
   * And in `onRequestPermissionsResult()`
+
     > private int final REQUEST_STORAGE_PERMISSION=1;
 
 * Use Java and Android API’s e.g
@@ -171,6 +174,7 @@ android:layout_height="wrap​_content"​/>
 
 ## Espresso tests
 * Every Espresso test class usually targets an Activity, therefore the name should match the name of the targeted Activity followed by ​Test,.
+
   > SignInActivityTest 
 
 
