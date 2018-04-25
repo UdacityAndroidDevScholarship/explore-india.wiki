@@ -59,7 +59,7 @@ place_status = 2 // that is place_status = verified
 * ## API's
 
 ### State's (All states in India)
- Url: https://ei.wevands.com/api/v1.0.0/states.php (Right click and click on "Copy link ..")
+ Url [ *Method: `GET`* ]: https://ei.wevands.com/api/v1.0.0/states.php (Right click and click on "Copy link ..")
  
  #### PARAMS
    | **param** | **value type** |
@@ -89,7 +89,7 @@ place_status = 2 // that is place_status = verified
 ```
 
 ### Cities (All `cities` in particular `state`)
- Url: https://ei.wevands.com/api/v1.0.0/cities.php (Right click and click on "Copy link ..")
+ Url [ *Method: `GET`* ]: https://ei.wevands.com/api/v1.0.0/cities.php (Right click and click on "Copy link ..")
  
  #### PARAMS
    | **param**    | **value type** |
@@ -126,7 +126,7 @@ place_status = 2 // that is place_status = verified
 ```
 
 ### Places (All `places` in particular `city`)
- Url: https://ei.wevands.com/api/v1.0.0/places.php (Right click and click on "Copy link ..")
+ Url [ *Method: `GET`* ]: https://ei.wevands.com/api/v1.0.0/places.php (Right click and click on "Copy link ..")
  
  #### PARAMS
    | **param**    | **value type** |
