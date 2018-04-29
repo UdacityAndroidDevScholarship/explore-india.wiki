@@ -24,4 +24,5 @@ So come, join and lets together Explore India!
 Login Page 
 ![Login Page](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/0%20Login.PNG)
 
-
+Home page which shows popular places based on your location
+![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/1%20Home%201.jpg)
