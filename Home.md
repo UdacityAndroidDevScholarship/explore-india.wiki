@@ -21,4 +21,4 @@ So come, join and lets together Explore India!
 
 ## Flow of the app :
 
-![Login Page ](https://drive.google.com/drive/u/1/folders/1w4Pq2oYY9Mo3aLiiksa5SZA9iN-kmUIi)
+![Login Page](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/0%20Login.PNG)
