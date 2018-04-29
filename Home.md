@@ -22,16 +22,16 @@ So come, join and lets together Explore India!
 ## Flow of the app :
 
 
-Login Page 
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/0%20Login.PNG)
+
+![Login Page ](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/0%20Login.PNG)
 
 
-Home page which shows popular places based on your location
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/1%20Home%201.jpg)
+
+![Home page which shows popular places based on your location](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/1%20Home%201.jpg)
 
 
-Search Page
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/3%20Search%201.jpg)
+
+![Search Page](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/3%20Search%201.jpg)
 
 
 Search Result
