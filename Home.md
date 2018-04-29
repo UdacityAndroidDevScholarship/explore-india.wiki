@@ -18,3 +18,5 @@ So come, join and lets together Explore India!
 * Get best possible information about locations, places and its facts. In future, we also plan to extend to culture, food, festivals in India
 * Provide a platform to users for sharing information about their native place, or places they visit and upload with the rest of the world.
 * Overall provide an exhilarating experience for every adventurous user or traveler and all under one roof.
+
+## Flow of the app :
