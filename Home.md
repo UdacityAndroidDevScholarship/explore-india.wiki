@@ -1,7 +1,10 @@
-## Project Idea
-Explore-India project aims to provide a single platform where visitors can get all guide information & local guide can easily help the visitors by giving their reviews and add more places.
-The application currently aim for Minimum Viable Product i.e MVP and hence, We've limited the options.
-This application is a collaborative project made by the Google Udacity Android Developer Scholars. 
+**# Explore India**
 
-In case of any query/advice, reach out to the project moderators on Slack channel #cp_explore_india
+Hey Developer, Welcome to the team! Let’s collaborate and build a spellbinding application : Explore India!
 
+Table of contents : 
+1. A Summary of the app
+2. Objectives
+3. Flow of the app
+
+**## Summary : **
