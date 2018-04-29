@@ -22,6 +22,6 @@ So come, join and lets together Explore India!
 ## Flow of the app :
 
 Login Page 
-![Login Page](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/0%20Login.PNG=250*250)
+![Login Page](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/0%20Login.PNG)
 
 
