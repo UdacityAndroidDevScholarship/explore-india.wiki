@@ -30,7 +30,7 @@ So come, join and lets together Explore India!
 ![Home page which shows popular places based on your location](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/1%20Home%201.jpg)
 
 
-
+Search Page
 ![Search Page](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/3%20Search%201.jpg)
 
 
