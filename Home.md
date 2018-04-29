@@ -22,11 +22,11 @@ So come, join and lets together Explore India!
 ## Flow of the app :
 
 
-
+Login Page
 ![Login Page ](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/0%20Login.PNG)
 
 
-
+Home page which shows popular places based on your location
 ![Home page which shows popular places based on your location](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/1%20Home%201.jpg)
 
 
@@ -35,44 +35,44 @@ Search Page
 
 
 Search Result
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/4%20Search%202.jpg)
+![Search Result](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/4%20Search%202.jpg)
 
 
 Add place information page
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/5%20Add%20Place.jpg)
+![Add place information page](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/5%20Add%20Place.jpg)
 
 
 Most Liked Places
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/6%20Liked%20Places.jpg)
+![Most Liked Places](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/6%20Liked%20Places.jpg)
 
 
 Profile Information page
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/7%20Profile.jpg)
+![Profile Information page](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/7%20Profile.jpg)
 
 
 Button for region wise search
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/When%20top%20left%20icon%20is%20clicked.png)
+![Button for region wise search](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/When%20top%20left%20icon%20is%20clicked.png)
 
 
 Region wise search result
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/8%20States.jpg)
+![Region wise search result](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/8%20States.jpg)
 
 
 Example search for Western region
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/9%20States%20Scroll.jpg)
+![Example search for Western region](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/9%20States%20Scroll.jpg)
 
 
 Example : Gujarat state selected in search and it's places being displayed
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/10%20Gujarat%20Places.jpg)
+![Example : Gujarat state selected in search and it's places being displayed](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/10%20Gujarat%20Places.jpg)
 
 
 Cities selected in state search
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/11%20Gujarat%20Cities.jpg)
+![Cities selected in state search](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/11%20Gujarat%20Cities.jpg)
 
 
 Ahemdabad selected from cities listed above
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/12%20City%20Detail.jpg)
+![Ahemdabad selected from cities listed above](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/12%20City%20Detail.jpg)
 
 
 Place selected and its information displayed
-![](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/13%20Place%20Detail.jpg)
+![Place selected and its information displayed](https://github.com/UdacityAndroidDevScholarship/explore-india/blob/master/images/13%20Place%20Detail.jpg)
