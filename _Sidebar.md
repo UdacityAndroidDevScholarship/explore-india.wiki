@@ -1,7 +1,7 @@
 ## Pages
 
-##### [Home](https://github.com/UdacityAndroidDevScholarship/explore-india/wiki)
-#### [API's](https://github.com/UdacityAndroidDevScholarship/explore-india/wiki/API's)
+* [Home](https://github.com/UdacityAndroidDevScholarship/explore-india/wiki)
+* [API's](https://github.com/UdacityAndroidDevScholarship/explore-india/wiki/API's)
 * [Coding guidelines](https://github.com/UdacityAndroidDevScholarship/explore-india/wiki/Coding-guidelines)
 * [Contact Us](https://github.com/UdacityAndroidDevScholarship/explore-india/wiki/Contact-Us)
 * [Contribution Guidelines](https://github.com/UdacityAndroidDevScholarship/explore-india/wiki/Contribution-Guidelines)
