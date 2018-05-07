@@ -58,6 +58,33 @@ place_status = 2 // that is place_status = verified
 
 * ## API's
 
+### Create User (Register user in EI server)
+
+ Url [ **Method: `POST`** ]: https://ei.wevands.com/api/v1.0.0/add_user.php (Right click and click on "Copy link ..")
+ 
+ #### PARAMS
+   | **param**           | **value type** |
+   |---------------------|----------------|
+   | [**GET**] `token`   | unique token id|
+   | `first_name`        | First Name     |
+   | `last_name`         | Last Name      |
+   | `country_code`      | Country Code (+91) for India |
+   | `mobile`            | Mobile number (10 digit) |
+   | `firebase_db_id`    | User id from firebase |
+   | `firebase_token`    | Firebase notification token |
+
+ #### Response Example:
+ ```
+ {
+    "success": true,
+    "message": "Success",
+    "response": {
+            "id": 1,
+            "user_hash": "7ebd76c375082e7e48fc60b05fa93f4e"
+        }
+ }
+```
+
 ### State's (All states in India)
  Url [ **Method: `GET`** ]: https://ei.wevands.com/api/v1.0.0/states.php (Right click and click on "Copy link ..")
  
