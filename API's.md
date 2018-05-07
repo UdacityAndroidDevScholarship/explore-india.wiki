@@ -66,12 +66,12 @@ place_status = 2 // that is place_status = verified
    | **param**           | **value type** |
    |---------------------|----------------|
    | [**GET**] `token`   | unique token id|
-   | `first_name`        | First Name     |
-   | `last_name`         | Last Name      |
-   | `country_code`      | Country Code (+91) for India |
-   | `mobile`            | Mobile number (10 digit) |
-   | `firebase_db_id`    | User id from firebase |
-   | `firebase_token`    | Firebase notification token |
+   | [**POST**] `first_name`        | First Name     |
+   | [**POST**] `last_name`         | Last Name      |
+   | [**POST**] `country_code`      | Country Code (+91) for India |
+   | [**POST**] `mobile`            | Mobile number (10 digit) |
+   | [**POST**] `firebase_db_id`    | User id from firebase |
+   | [**POST**] `firebase_token`    | Firebase notification token |
 
  #### Response Example:
  ```
@@ -91,7 +91,7 @@ place_status = 2 // that is place_status = verified
  #### PARAMS
    | **param** | **value type** |
    |-----------|----------------|
-   | `token`   | unique token id|
+   | [**GET**] `token`   | unique token id|
 
  #### Response Example:
  ```
@@ -121,8 +121,8 @@ place_status = 2 // that is place_status = verified
  #### PARAMS
    | **param**    | **value type** |
    |--------------|----------------|
-   | `token`      | unique token id|
-   | `state_code` | 2 Char         |
+   | [**GET**] `token`      | unique token id|
+   | [**GET**] `state_code` | 2 Char         |
 
  #### Response Example:
  ```
@@ -158,8 +158,8 @@ place_status = 2 // that is place_status = verified
  #### PARAMS
    | **param**    | **value type** |
    |--------------|----------------|
-   | `token`      | unique token id|
-   | `city_id`    | Integer        |
+   | [**GET**] `token`      | unique token id|
+   | [**GET**] `city_id`    | Integer        |
 
  #### Response Example:
  ```
